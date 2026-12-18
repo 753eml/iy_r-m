@@ -1,6 +1,6 @@
 # IY:R - M
 
-# Full Credits to [Infinite Yield (infyiff.github.io)](https://infyiff.github.io) and [IYR.LOL](https://iyr.lol)
+# Full Credits to [Infinite Yield](https://infyiff.github.io) and (what used to exist): IYR.LOL
 
 # The beta version severely needs to catch up on the latest changes, thus the current deployment will stay on hold (for now).
 
